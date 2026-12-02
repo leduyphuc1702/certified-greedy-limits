@@ -26,6 +26,7 @@ Code, preregistrations and raw results for the preprint
 | `v22_certified_head/` | Development certified BF16-out head. |
 | `paper_eval/` | Held-out evaluation behind Table 1 of the paper, oracle audit and reference audit. |
 | `paper/` | LaTeX source (`tectonic main.tex`). |
+| `killtest_seq/` | Follow-up study, preregistered (v3, frozen 2026-12-02 before any test-prompt run, registered on OSF): calibrated precision triggers vs speculative verification at the sequence level. Start with `killtest_seq/PREREG_v3.md` and `README_KILLTEST.md`. |
 
 Each directory has a `PREREG.md` with the pass thresholds, written before its run. These files were kept privately and not deposited in a public registry before the experiments; they are released verbatim.
 

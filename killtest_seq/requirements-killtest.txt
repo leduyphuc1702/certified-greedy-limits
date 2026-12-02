@@ -1,0 +1,10 @@
+# Versions used for the calibration runs on Apple MPS (Python 3.11.15, macOS 27, arm64).
+# On CUDA, install the matching torch build for your driver; keep the other versions.
+torch==2.15.0
+transformers==5.24.1
+datasets==5.2.0
+numpy==2.4.6
+tokenizers==0.23.3
+safetensors==0.8.0
+huggingface_hub==2.4.0
+accelerate==1.16.0
