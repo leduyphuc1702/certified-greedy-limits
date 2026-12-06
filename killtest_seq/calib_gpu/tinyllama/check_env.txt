@@ -1,0 +1,13 @@
+torch            frozen 2.15.0     installed 2.15.0
+transformers     frozen 5.24.1     installed 5.24.1
+datasets         frozen 5.2.0      installed 5.2.0
+numpy            frozen 2.4.6      installed 2.4.6
+tokenizers       frozen 0.23.3     installed 0.23.3
+safetensors      frozen 0.8.0      installed 0.8.0
+huggingface_hub  frozen 2.4.0      installed 2.4.0
+accelerate       frozen 1.16.0     installed 1.16.0
+Qwen/Qwen2.5-0.5B-Instruct           not downloaded
+TinyLlama/TinyLlama-1.1B-Chat-v1.0   ok
+Qwen/Qwen2.5-1.5B-Instruct           not downloaded
+openai/gsm8k                         ok
+Salesforce/wikitext                  ok

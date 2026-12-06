@@ -1,0 +1,48 @@
+qwen15 fp8: gates HP 1.000000 LP 1.000000, screening Delta_h 0.1323
+  M2 certified: margin q=0.09, identical 1.0, C1 0.772, C2 0.091
+    margin: q=0.09 C2 0.091 fails 0
+    negent: q=0.26 C2 0.26 fails 0
+    p1: q=0.16 C2 0.16 fails 1
+  M1: no certified threshold; non-identical at q=0.60: {'margin': 105, 'negent': 105, 'p1': 105}
+  best S_k: k=16 C1 1.173 C2 0.071; K q=0.01 C2 0.077; M2x margin q=0.01 C2 0.074
+  kill criteria on calibration: C2 ratio 1.28 (need <= 0.67), C1 ratio 0.66 (need <= 1)
+qwen15 int4: gates HP 1.000000 LP 1.000000, screening Delta_h 0.3528
+  M2 certified: margin q=0.32, identical 0.992, C1 0.952, C2 0.322
+    margin: q=0.32 C2 0.322 fails 1
+    negent: q=0.38 C2 0.382 fails 1
+    p1: q=0.35 C2 0.352 fails 1
+  M1: no certified threshold; non-identical at q=0.60: {'margin': 128, 'negent': 128, 'p1': 128}
+  best S_k: k=16 C1 2.091 C2 0.126; K q=0.01 C2 0.128; M2x p1 q=0.01 C2 0.128
+  kill criteria on calibration: C2 ratio 2.56 (need <= 0.67), C1 ratio 0.46 (need <= 1)
+qwen15 int8: gates HP 1.000000 LP 1.000000, screening Delta_h 0.0368
+  M2 certified: margin q=0.06, identical 0.992, C1 0.709, C2 0.06
+    margin: q=0.06 C2 0.06 fails 1
+    negent: q=0.21 C2 0.211 fails 1
+    p1: q=0.14 C2 0.14 fails 1
+  M1: no certified threshold; non-identical at q=0.60: {'margin': 82, 'negent': 82, 'p1': 82}
+  best S_k: k=16 C1 1.066 C2 0.065; K q=0.01 C2 0.071; M2x margin q=0.01 C2 0.068
+  kill criteria on calibration: C2 ratio 0.92 (need <= 0.67), C1 ratio 0.66 (need <= 1)
+qwen15 head-int4: gates HP 1.000000 LP 1.000000, screening Delta_h 0.0000
+  M2 certified: margin q=0.11, identical 0.992, C1 0.83, C2 0.116
+    margin: q=0.11 C2 0.116 fails 1
+    negent: q=0.26 C2 0.261 fails 1
+    p1: q=0.15 C2 0.154 fails 1
+  M1: certified {'pair': [0, 37], 'q': 0.23, 'g': 37, 'fails': 0, 'identical': 1.0, 'C2': 0.230010986328125}
+  best S_k: k=16 C1 1.49 C2 0.09; K q=0.01 C2 0.094; M2x margin q=0.01 C2 0.093
+  kill criteria on calibration: C2 ratio 1.29 (need <= 0.67), C1 ratio 0.56 (need <= 1)
+qwen15 int8-lastq: gates HP 1.000000 LP 1.000000, screening Delta_h 0.0161
+  M2 certified: margin q=0.03, identical 1.0, C1 0.624, C2 0.03
+    margin: q=0.03 C2 0.03 fails 0
+    negent: q=0.18 C2 0.181 fails 1
+    p1: q=0.12 C2 0.12 fails 1
+  M1: no certified threshold; non-identical at q=0.60: {'margin': 40, 'negent': 40, 'p1': 40}
+  best S_k: k=16 C1 1.039 C2 0.064; K q=0.01 C2 0.07; M2x margin q=0.01 C2 0.066
+  kill criteria on calibration: C2 ratio 0.47 (need <= 0.67), C1 ratio 0.60 (need <= 1)
+qwen15 int8-lasth: gates HP 1.000000 LP 1.000000, screening Delta_h 0.0217
+  M2 certified: margin q=0.03, identical 1.0, C1 0.634, C2 0.03
+    margin: q=0.03 C2 0.03 fails 0
+    negent: q=0.21 C2 0.211 fails 1
+    p1: q=0.13 C2 0.13 fails 0
+  M1: no certified threshold; non-identical at q=0.60: {'margin': 61, 'negent': 61, 'p1': 61}
+  best S_k: k=16 C1 1.049 C2 0.064; K q=0.01 C2 0.07; M2x margin q=0.01 C2 0.067
+  kill criteria on calibration: C2 ratio 0.47 (need <= 0.67), C1 ratio 0.60 (need <= 1)

@@ -1,0 +1,48 @@
+tinyllama fp8: gates HP 1.000000 LP 1.000000, screening Delta_h 0.0574
+  M2 certified: margin q=0.08, identical 0.992, C1 0.814, C2 0.081
+    margin: q=0.08 C2 0.081 fails 1
+    negent: q=0.4 C2 0.4 fails 1
+    p1: q=0.26 C2 0.26 fails 1
+  M1: no certified threshold; non-identical at q=0.60: {'margin': 109, 'negent': 109, 'p1': 109}
+  best S_k: k=16 C1 1.182 C2 0.072; K q=0.01 C2 0.077; M2x margin q=0.01 C2 0.075
+  kill criteria on calibration: C2 ratio 1.13 (need <= 0.67), C1 ratio 0.69 (need <= 1)
+tinyllama int4: gates HP 1.000000 LP 1.000000, screening Delta_h 0.3121
+  M2 certified: margin q=0.3, identical 0.992, C1 0.906, C2 0.304
+    margin: q=0.3 C2 0.304 fails 1
+    negent: q=0.36 C2 0.367 fails 0
+    p1: q=0.32 C2 0.324 fails 1
+  M1: no certified threshold; non-identical at q=0.60: {'margin': 128, 'negent': 128, 'p1': 128}
+  best S_k: k=16 C1 2.036 C2 0.123; K q=0.01 C2 0.127; M2x margin q=0.01 C2 0.126
+  kill criteria on calibration: C2 ratio 2.47 (need <= 0.67), C1 ratio 0.44 (need <= 1)
+tinyllama int8: gates HP 1.000000 LP 1.000000, screening Delta_h 0.0239
+  M2 certified: margin q=0.04, identical 0.992, C1 0.736, C2 0.04
+    margin: q=0.04 C2 0.04 fails 1
+    negent: q=0.23 C2 0.232 fails 1
+    p1: q=0.15 C2 0.152 fails 1
+  M1: no certified threshold; non-identical at q=0.60: {'margin': 94, 'negent': 94, 'p1': 94}
+  best S_k: k=16 C1 1.071 C2 0.065; K q=0.01 C2 0.071; M2x margin q=0.01 C2 0.068
+  kill criteria on calibration: C2 ratio 0.62 (need <= 0.67), C1 ratio 0.69 (need <= 1)
+tinyllama head-int4: gates HP 1.000000 LP 1.000000, screening Delta_h 0.0000
+  M2 certified: margin q=0.15, identical 1.0, C1 0.844, C2 0.152
+    margin: q=0.15 C2 0.152 fails 0
+    negent: q=0.22 C2 0.231 fails 1
+    p1: q=0.19 C2 0.196 fails 1
+  M1: certified {'pair': [0, 39], 'q': 0.21, 'g': 39, 'fails': 0, 'identical': 1.0, 'C2': 0.21002197265625}
+  best S_k: k=16 C1 1.355 C2 0.082; K q=0.01 C2 0.087; M2x margin q=0.01 C2 0.085
+  kill criteria on calibration: C2 ratio 1.85 (need <= 0.67), C1 ratio 0.62 (need <= 1)
+tinyllama int8-lastq: gates HP 1.000000 LP 1.000000, screening Delta_h 0.0146
+  M2 certified: margin q=0.03, identical 0.992, C1 0.685, C2 0.03
+    margin: q=0.03 C2 0.03 fails 1
+    negent: q=0.24 C2 0.241 fails 1
+    p1: q=0.15 C2 0.151 fails 1
+  M1: no certified threshold; non-identical at q=0.60: {'margin': 36, 'negent': 36, 'p1': 36}
+  best S_k: k=16 C1 1.034 C2 0.063; K q=0.01 C2 0.069; M2x margin q=0.01 C2 0.067
+  kill criteria on calibration: C2 ratio 0.47 (need <= 0.67), C1 ratio 0.66 (need <= 1)
+tinyllama int8-lasth: gates HP 1.000000 LP 1.000000, screening Delta_h 0.0185
+  M2 certified: margin q=0.05, identical 1.0, C1 0.744, C2 0.05
+    margin: q=0.05 C2 0.05 fails 0
+    negent: q=0.25 C2 0.252 fails 1
+    p1: q=0.15 C2 0.151 fails 1
+  M1: no certified threshold; non-identical at q=0.60: {'margin': 65, 'negent': 65, 'p1': 65}
+  best S_k: k=16 C1 1.051 C2 0.064; K q=0.01 C2 0.07; M2x margin q=0.01 C2 0.067
+  kill criteria on calibration: C2 ratio 0.78 (need <= 0.67), C1 ratio 0.71 (need <= 1)
